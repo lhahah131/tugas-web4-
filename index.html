@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Responsif</title>
+   <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <!-- Welcome Modal -->
+    <div class="welcome-modal" id="welcomeModal">
+        <div class="modal-content">
+            <h2>Selamat Datang! 🌟</h2>
+            <p>Terima kasih telah mengunjungi website kami. Semoga Anda menikmati pengalaman browsing yang menyenangkan dan informatif!</p>
+            <button class="close-btn" id="closeModal">Tutup</button>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">CreativeWeb</a>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#services">Layanan</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">☰</div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Selamat Datang di CreativeWeb</h1>
+            <p>Platform kreatif untuk solusi digital yang inovatif dan menarik</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Article Section -->
+        <article class="article" id="about">
+            <h2>Tentang Kami</h2>
+            <p>Website ini dibuat dengan tujuan memberikan informasi yang bermanfaat dan layanan terbaik kepada pengguna. Kami percaya bahwa teknologi harus digunakan untuk mempermudah kehidupan sehari-hari dan membantu orang-orang mencapai tujuan mereka.</p>
+            <p>Dengan tim yang berpengalaman dan berdedikasi, kami terus berinovasi untuk memberikan pengalaman terbaik bagi setiap pengunjung website kami. Komitmen kami terhadap kualitas dan kepuasan pelanggan adalah prioritas utama kami.</p>
+        </article>
+
+        <article class="article" id="services">
+            <h2>Layanan Kami</h2>
+            <p>Kami menawarkan berbagai layanan yang dirancang untuk memenuhi kebutuhan Anda:</p>
+            <ul style="margin-left: 1.5rem; margin-top: 1rem; color: #34495e;">
+                <li style="margin-bottom: 0.8rem;">🎨 Desain Web Responsif & Modern</li>
+                <li style="margin-bottom: 0.8rem;">🚀 Pengembangan Aplikasi Kustom</li>
+                <li style="margin-bottom: 0.8rem;">💡 Konsultasi Teknologi Strategis</li>
+                <li style="margin-bottom: 0.8rem;">🔧 Dukungan Teknis 24/7</li>
+                <li style="margin-bottom: 0.8rem;">🎓 Pelatihan Digital Interaktif</li>
+            </ul>
+            <p>Setiap layanan kami dirancang dengan mempertimbangkan kebutuhan spesifik klien dan tren terbaru dalam industri teknologi.</p>
+        </article>
+
+        <!-- Contact Form -->
+        <section class="contact-form" id="contact">
+            <h2>Hubungi Kami</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Nama Lengkap</label>
+                    <input type="text" id="name" name="name" required>
+                    <div class="error-message" id="nameError">Nama harus diisi</div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                    <div class="error-message" id="emailError">Email harus valid</div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Pesan</label>
+                    <textarea id="message" name="message" required></textarea>
+                    <div class="error-message" id="messageError">Pesan harus diisi</div>
+                </div>
+                <button type="submit" class="submit-btn">Kirim Pesan</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 CreativeWeb. All rights reserved.</p>
+            <p>Designed with ❤️ for better web experience</p>
+        </div>
+    </footer>
+   <script src="main.js"></script> 
+</body>
+</html>
+
